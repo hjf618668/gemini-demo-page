@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Gemini agent 简介</title>
+<style>
+  :root{--bg:#f6f8fc;--card:#fff;--text:#1f2937;--muted:#5f6368;--line:#e3e7ee;--accent:#1a73e8;--chip:#e8f0fe}
+  [data-theme="dark"]{--bg:#111418;--card:#1a1f26;--text:#eef2f7;--muted:#9aa6b2;--line:#2a313c;--accent:#8ab4f8;--chip:#223047}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;padding:20px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+  .badge{background:var(--chip);color:var(--accent);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer}
+  .hero{background:linear-gradient(135deg,rgba(26,115,232,.1),rgba(52,168,83,.08));border:1px solid var(--line);border-radius:20px;padding:28px 24px;margin-bottom:18px}
+  h1{font-size:28px;margin-bottom:10px;line-height:1.3}
+  .lead{color:var(--muted);font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .card h2{font-size:16px;margin-bottom:6px}
+  .card p{font-size:14px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">Google Gemini agent</span>
+    <button id="toggle">切换深色</button>
+  </header>
+  <section class="hero">
+    <h1>在一条持续对话里，把多件事一起推进</h1>
+    <p class="lead">Gemini agent 在侧边栏的 Agent 标签中打开，无需每换一个话题就重新开对话。你可以一边继续聊天，一边让它在后台处理任务，结果会自动回到这里。</p>
+  </section>
+  <section class="grid">
+    <div class="card">
+      <h2>持续主对话</h2>
+      <p>所有进展集中在一处，并可在活动视图里统一查看各个任务的状态与结果。</p>
+    </div>
+    <div class="card">
+      <h2>多任务并行处理</h2>
+      <p>派发任务后不用干等，可以继续问其他问题，完成后会把结果直接带回对话。</p>
+    </div>
+    <div class="card">
+      <h2>连接个人应用</h2>
+      <p>结合 Gmail、日历、云端硬盘等已连接应用，协助查信息并主动提醒重要事项。</p>
+    </div>
+    <div class="card">
+      <h2>普通对话随时可用</h2>
+      <p>独立话题或临时提问仍可新开普通对话，需要实时语音、看画面时可配合 Gemini Live。</p>
+    </div>
+    <div class="card">
+      <h2>内置浏览器协同</h2>
+      <p>可打开网页、填表与查资料；遇到登录或验证码时可交给你临时接管，完成后继续。</p>
+    </div>
+    <div class="card">
+      <h2>纯静态零依赖</h2>
+      <p>本页面由单个 HTML 文件构成，无外部脚本加载，手机与电脑均可流畅打开。</p>
+    </div>
+  </section>
+  <footer>部署演示 · GitHub Pages</footer>
+</div>
+<script>
+  const b=document.getElementById('toggle'),r=document.documentElement;
+  b.onclick=()=>{const d=r.getAttribute('data-theme')==='dark';r.setAttribute('data-theme',d?'light':'dark');b.textContent=d?'切换深色':'切换浅色';};
+</script>
+</body>
+</html>
